@@ -1,0 +1,7 @@
+Nesta página é possível visualizar uma prévia e também ser direcionado a todos os documentos até aqui produzidos.
+
+## Documento de Visão
+
+O propósito deste documento é descrever as necessidades e funcionalidades gerais do sistema, determinando os requisitos de alto nível em termos de necessidade dos usuários finais. Os detalhes deste documento têm como foco demonstrar como o Sistema de Estacionamento satisfaz as necessidades envolvidas no processo de estacionamento aberto e fechado.
+
+[Visualizar documento completo](https://docs.google.com/document/d/1wwtkGyxuoTYDz6ASPriMrlzaT8MoqpcjOsR5Ydadh24/)
