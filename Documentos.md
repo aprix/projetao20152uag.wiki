@@ -8,4 +8,6 @@ O propósito deste documento é descrever as necessidades e funcionalidades gera
 
 ## Histórias de Usuário e Testes de Aceitação
 
-As histórias de usuário e seus respectivos testes de aceitação foram cadastrados na ferramenta [Pivotal Tracker](https://www.pivotaltracker.com/) e está disponível [aqui](https://www.pivotaltracker.com/n/projects/1430668a).
+As histórias de usuário e seus respectivos testes de aceitação foram cadastrados na ferramenta [Pivotal Tracker](https://www.pivotaltracker.com/).
+
+[Visualizar histórias de usuário e testes de aceitação](https://www.pivotaltracker.com/n/projects/1430668a)
