@@ -5,3 +5,7 @@ Nesta página é possível visualizar uma prévia e também ser direcionado a to
 O propósito deste documento é descrever as necessidades e funcionalidades gerais do sistema, determinando os requisitos de alto nível em termos de necessidade dos usuários finais. Os detalhes deste documento têm como foco demonstrar como o Sistema de Estacionamento satisfaz as necessidades envolvidas no processo de estacionamento aberto e fechado.
 
 [Visualizar documento completo](https://docs.google.com/document/d/1wwtkGyxuoTYDz6ASPriMrlzaT8MoqpcjOsR5Ydadh24/)
+
+## Histórias de Usuário e Testes de Aceitação
+
+As histórias de usuário e seus respectivos testes de aceitação foram cadastrados na ferramenta [Pivotal Tracker](https://www.pivotaltracker.com/) e está disponível [aqui](https://www.pivotaltracker.com/n/projects/1430668a).
