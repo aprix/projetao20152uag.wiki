@@ -11,3 +11,7 @@ O propósito deste documento é descrever as necessidades e funcionalidades gera
 As histórias de usuário e seus respectivos testes de aceitação foram cadastrados na ferramenta [Pivotal Tracker](https://www.pivotaltracker.com/).
 
 [Visualizar histórias de usuário e testes de aceitação](https://www.pivotaltracker.com/n/projects/1430668a)
+
+## Protótipos de Interface
+
+[Visualizar](https://drive.google.com/open?id=0B8nnbIV57hZxTzZUSmhEeVNadVk)
