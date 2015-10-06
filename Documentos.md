@@ -24,6 +24,6 @@ As histórias de usuário e seus respectivos testes de aceitação foram cadastr
 
 [Diagrama de classes](https://github.com/aprix/projetao20152uag/wiki)
 
-[Diagrama da atividade estacionar](https://drive.google.com/open?id=0B8nnbIV57hZxajhqR2duR2hDd00)
+[Diagrama de atividade](https://drive.google.com/open?id=0B8nnbIV57hZxajhqR2duR2hDd00)
 
-[Diagrama de sequência para a funcionalidade estacionar](https://drive.google.com/open?id=0B8nnbIV57hZxRWVKeUVBTXhNcVU)
+[Diagrama de sequência](https://drive.google.com/open?id=0B8nnbIV57hZxRWVKeUVBTXhNcVU)
