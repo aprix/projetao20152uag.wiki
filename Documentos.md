@@ -15,3 +15,15 @@ As histórias de usuário e seus respectivos testes de aceitação foram cadastr
 ## Protótipos de Interface
 
 [Visualizar](https://drive.google.com/open?id=0B8nnbIV57hZxTzZUSmhEeVNadVk)
+
+## Banco de Dados
+
+[Modelo Lógico](https://github.com/aprix/projetao20152uag/wiki)
+
+## Projeto arquitetural
+
+[Diagrama de classes](https://github.com/aprix/projetao20152uag/wiki)
+
+[Diagrama da atividade estacionar](https://drive.google.com/open?id=0B8nnbIV57hZxajhqR2duR2hDd00)
+
+[Diagrama de sequência para a funcionalidade estacionar](https://drive.google.com/open?id=0B8nnbIV57hZxRWVKeUVBTXhNcVU)
