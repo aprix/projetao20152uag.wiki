@@ -18,7 +18,7 @@ As histórias de usuário e seus respectivos testes de aceitação foram cadastr
 
 ## Banco de Dados
 
-[Modelo Lógico](https://github.com/aprix/projetao20152uag/wiki)
+[Modelo](https://drive.google.com/open?id=1cTJvBYqQYqqdj75UImdbW0agRW3d5TgoXXaLu4bqsA0)
 
 ## Projeto arquitetural
 
