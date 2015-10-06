@@ -20,6 +20,10 @@ As histórias de usuário e seus respectivos testes de aceitação foram cadastr
 
 [Modelo](https://drive.google.com/open?id=1cTJvBYqQYqqdj75UImdbW0agRW3d5TgoXXaLu4bqsA0)
 
+[MER](https://drive.google.com/open?id=0B8nnbIV57hZxdGtvSTVHTGZCV28)
+
+[Modelo Lógito](https://drive.google.com/open?id=0B8nnbIV57hZxN19GcTdiejJhOWc)
+
 ## Projeto arquitetural
 
 [Diagrama de classes](https://drive.google.com/open?id=0B_VlEXvkvv70dzcyNV9UNTc0LTA)
