@@ -22,7 +22,7 @@ As histórias de usuário e seus respectivos testes de aceitação foram cadastr
 
 [MER](https://drive.google.com/open?id=0B8nnbIV57hZxdGtvSTVHTGZCV28)
 
-[Modelo Lógito](https://drive.google.com/open?id=0B8nnbIV57hZxN19GcTdiejJhOWc)
+[Modelo Lógico](https://drive.google.com/open?id=0B8nnbIV57hZxN19GcTdiejJhOWc)
 
 ## Projeto arquitetural
 
