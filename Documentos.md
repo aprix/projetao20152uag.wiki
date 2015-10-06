@@ -22,7 +22,7 @@ As histórias de usuário e seus respectivos testes de aceitação foram cadastr
 
 ## Projeto arquitetural
 
-[Diagrama de classes](https://github.com/aprix/projetao20152uag/wiki)
+[Diagrama de classes](https://drive.google.com/open?id=0B_VlEXvkvv70dzcyNV9UNTc0LTA)
 
 [Diagrama de atividade](https://drive.google.com/open?id=0B8nnbIV57hZxajhqR2duR2hDd00)
 
