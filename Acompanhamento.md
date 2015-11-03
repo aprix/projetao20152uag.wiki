@@ -1,2 +1,11 @@
 # Tabela de Riscos
 [Visualizar](https://drive.google.com/open?id=1YKifrgDaUAgiz1cHhvUgJ2wXRBFumwhyOXO8ZXMSVx0)
+
+# Métricas
+[Testes de Aceitação, User Stories e Commits](https://drive.google.com/open?id=1r-mi0vGaSgYfxv38Yzbg-VR-JA2-_r5nun1RcGzC8hI)
+
+[GitHub Punch Card](https://github.com/aprix/projetao20152uag/graphs/punch-card)
+
+[GitHub Contribuições](https://github.com/aprix/projetao20152uag/graphs/contributors)
+
+[Gráficos gerados com o GitStats](https://drive.google.com/open?id=0B8nnbIV57hZxVmNva19KNU1BNlU)
