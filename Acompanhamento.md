@@ -8,7 +8,7 @@
 
 [GitHub Contribuições](https://github.com/aprix/projetao20152uag/graphs/contributors)
 
-[Gráficos gerados com o GitStats](https://drive.google.com/open?id=0B8nnbIV57hZxVmNva19KNU1BNlU)
+[Gráficos gerados com o GitStats](https://drive.google.com/open?id=0B8nnbIV57hZxQTZHekxpa052WGc)
 
 # Testes de Usabilidade
 [Release 2](https://docs.google.com/document/d/1UctS59jehn_-r1IhYF3dxlsjIJ2zj3TUNOXf3syJzpQ/edit)
