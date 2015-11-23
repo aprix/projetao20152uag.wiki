@@ -12,3 +12,4 @@
 
 # Testes de Usabilidade
 [Release 2](https://docs.google.com/document/d/1UctS59jehn_-r1IhYF3dxlsjIJ2zj3TUNOXf3syJzpQ/edit)
+[Release 3](https://docs.google.com/document/d/16IADa8oowJ8bIyQ0G8wDquxNrPEDqol9Xxqx0at7-zA/edit?usp=sharing)
