@@ -14,3 +14,5 @@
 [Release 2](https://docs.google.com/document/d/1UctS59jehn_-r1IhYF3dxlsjIJ2zj3TUNOXf3syJzpQ/edit)
 
 [Release 3](https://docs.google.com/document/d/16IADa8oowJ8bIyQ0G8wDquxNrPEDqol9Xxqx0at7-zA/edit?usp=sharing)
+
+[Release 4](https://docs.google.com/document/d/1dHd__FR8Jzs4w77gA9c9Uy_VMfRU0b1GClSAFWDi9SM/edit?usp=sharing)
